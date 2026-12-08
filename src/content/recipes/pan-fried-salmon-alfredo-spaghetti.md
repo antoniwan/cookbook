@@ -29,9 +29,9 @@ Six salmon fillets in a thin seasoned flour coat, pan-fried crisp. Three get cho
 - 3 tablespoons butter, for the salmon
 - 3 garlic cloves, smashed
 - 1 lemon, halved
-- Thin spaghetti
+- 12 ounces thin spaghetti
 - 2 tablespoons butter, for the pasta pot
-- Alfredo sauce
+- 1 jar (15 ounces) Alfredo sauce
 - Grana Padano, for grating
 
 ## Equipment
@@ -62,6 +62,6 @@ Six salmon fillets in a thin seasoned flour coat, pan-fried crisp. Three get cho
 
 ## Notes
 
-- The thin spaghetti and the Alfredo sauce were not measured the night this was cooked. Add the pasta in sections and stop while the sauce still coats it.
+- The spaghetti and Alfredo amounts are estimates. Neither was measured the night this was cooked. Add the pasta in sections and stop while the sauce still coats it.
 - Six fillets crowd one skillet and steam instead of crisping. Cook them in two batches, or run two skillets at once and skip the oven.
 - Chopping the salmon small puts it in every bite. The half fillet on top keeps one crisp piece on the plate.
