@@ -4,11 +4,11 @@ For Antonio. Agreed direction: October 16, 2026.
 
 ## Goal
 
-Build a consistent photograph collection for all 28 dishes. Use the same photographs for each recipe's English and Spanish pages.
+Build a consistent photograph collection for all 29 dishes. Use the same photographs for each recipe's English and Spanish pages.
 
 Use the [recipe shot list](recipe-shot-list.md) for recipe-specific covers, details, and optional process photographs.
 
-Twenty-six dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
+Twenty-seven dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
 
 Use warm, honest family-kitchen photography. Let the garlic and strawberry characters provide the whimsy outside the photographs.
 
@@ -174,6 +174,7 @@ Check a dish only after its new photograph is published and verified. This is a 
 - [ ] [Mia's Chicken "Nuggets"](../src/content/recipes/mias-chicken-nuggets-en.md)
 - [ ] [Mia's Cinnamon Pancakes](../src/content/recipes/mias-cinnamon-pancakes.md)
 - [ ] [Mia's Vegan Cupcakes](../src/content/recipes/mias-vegan-cupcakes.md)
+- [ ] [Pan-Fried Salmon Alfredo Spaghetti](../src/content/recipes/pan-fried-salmon-alfredo-spaghetti.md)
 - [ ] [Pastel de Banana](../src/content/recipes/pastel-de-banana-en.md)
 - [ ] [Patatas Bravas](../src/content/recipes/patatas-bravas.md)
 - [ ] [Patatas y Batatas Bravas](../src/content/recipes/patatas-y-batatas-bravas.md)

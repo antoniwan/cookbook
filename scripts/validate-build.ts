@@ -12,7 +12,10 @@ const schemasIn = (html: string): any[] =>
   [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) =>
     JSON.parse(match[1]),
   );
-assert.equal(catalogue.recipes.length, manifest.files.length);
+// Recipes written for Cookbook have no migration record; every migrated one must still be here.
+const builtSlugs = new Set(catalogue.recipes.map((recipe: any) => recipe.slug));
+for (const file of manifest.files)
+  assert.ok(builtSlugs.has(file.slug), file.slug + ': migrated recipe is missing');
 assert.equal(
   new Set(catalogue.recipes.map((recipe: any) => recipe.id)).size,
   catalogue.recipes.length,
@@ -208,7 +211,10 @@ for (const icon of ['garlic', 'strawberry', 'garlic-angry'])
   assert.ok(existsSync(join(dist, 'icons', `${icon}.webp`)));
 assert.ok(!readFileSync(join(dist, 'index.html'), 'utf8').includes('✳'));
 assert.ok(!readFileSync(join(dist, 'index.html'), 'utf8').includes('wordmark-dot'));
-assert.equal((readFileSync(join(dist, 'rss.xml'), 'utf8').match(/<item>/g) ?? []).length, 28);
+assert.equal(
+  (readFileSync(join(dist, 'rss.xml'), 'utf8').match(/<item>/g) ?? []).length,
+  listedRecipes.length,
+);
 console.log(
   `Validated ${catalogue.recipes.length} recipe pages, translations, machine endpoints, structured data, images, and internal links.`,
 );
