@@ -1,12 +1,12 @@
 # Recipe shot list
 
-For Antonio. Updated October 17, 2026.
+For Antonio. Updated December 7, 2026.
 
 ## Scope
 
-The collection contains 28 dishes and 40 language-specific pages. Photograph each dish once for both languages.
+The collection contains 29 dishes and 41 language-specific pages. Photograph each dish once for both languages.
 
-Twenty-six dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
+Twenty-seven dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
 
 Patatas y Batatas Bravas has a preparation photograph. It still needs a completed-dish cover.
 
@@ -14,7 +14,7 @@ The site is live with placeholders. This checklist does not block publication.
 
 ## Use this checklist
 
-1. Start with the 26 dishes that need covers.
+1. Start with the 27 dishes that need covers.
 2. Capture the cover before serving.
 3. Capture the recommended detail while the dish is available.
 4. Capture an optional process shot only when it explains the method.
@@ -22,7 +22,7 @@ The site is live with placeholders. This checklist does not block publication.
 
 These boxes track capture, not publication. Track published replacements in the [photography plan](recipe-photography.md#completion-tracker).
 
-Minimum remaining capture: 26 cover photographs. Recommended capture: 26 covers and 26 details, plus selected process photographs.
+Minimum remaining capture: 27 cover photographs. Recommended capture: 27 covers and 27 details, plus selected process photographs.
 
 A complete refresh includes the two existing covers. That adds two covers and two details to the recommended capture.
 
@@ -154,6 +154,12 @@ Keep the existing bowl photograph in method step 3. Do not repeat that photograp
 - [ ] Cover: photograph the finished golden pieces at approximately 45 degrees.
 - [ ] Recommended detail: photograph one opened piece showing its coating and cooked center.
 - [ ] Optional process: photograph the flour-coated chicken before frying.
+
+### [Pan-Fried Salmon Alfredo Spaghetti](../src/content/recipes/pan-fried-salmon-alfredo-spaghetti.md)
+
+- [ ] Cover: photograph a plate of the pasta with half a fillet on top at approximately 45 degrees, after the cheese goes on.
+- [ ] Recommended detail: photograph the crisp flour coat on the half fillet against the chopped salmon in the pasta.
+- [ ] Optional process: photograph the salmon chopped into the sauce before the spaghetti goes in.
 
 ### [Perfect Crispy Oven Drumsticks](../src/content/recipes/perfect-crispy-oven-drumsticks.md)
 

@@ -32,9 +32,11 @@ Structured data covers recipes, recipe lists, breadcrumbs, and site identity. Su
 
 The first migration copies already-public recipes from Notes. It does not read Panda or change the Notes site.
 
+A recipe written for Cookbook after that migration has no record in docs/migration.json. Add its file to src/content/recipes/ and an entry to the photography plan and the shot list.
+
 Each page keeps its image credit and license. Asset source records are in docs/migration.json.
 
-The [recipe photography plan](docs/recipe-photography.md) records the visual direction, capture checklist, and progress for all 28 dishes.
+The [recipe photography plan](docs/recipe-photography.md) records the visual direction, capture checklist, and progress for all 29 dishes.
 
 The [photo rulebook](docs/photo-rulebook.md) sets the quality bar for photographs and explains the reasons behind each rule, with practice drills. The [photo scorecard](docs/photo-scorecard.md) grades each candidate as keep, edit, or retake. The [photo and layout audit](docs/photo-audit-2026-10.md) records how the site crops photographs.
 
