@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Beef and Chicken Heart Burgers: ground beef, chicken hearts, and bacon on brioche, with the smash version in the notes.
+
 - Add Pan-Fried Salmon Alfredo Spaghetti, the first recipe written for Cookbook instead of copied from Notes. The build check now requires every migrated recipe to be present and counts the feed from the recipe list, so a new recipe no longer needs a migration record.
 
 - Pin a kitchen notice over the book on the first visit: the cookbook is still in the oven, browse at your own peril. It speaks Spanish on Spanish recipes, closes with its button, the ×, Escape, or a tap outside, and stays closed after that. The screensaver waits while it is open.

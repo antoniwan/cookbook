@@ -4,11 +4,11 @@ For Antonio. Agreed direction: October 16, 2026.
 
 ## Goal
 
-Build a consistent photograph collection for all 29 dishes. Use the same photographs for each recipe's English and Spanish pages.
+Build a consistent photograph collection for all 30 dishes. Use the same photographs for each recipe's English and Spanish pages.
 
 Use the [recipe shot list](recipe-shot-list.md) for recipe-specific covers, details, and optional process photographs.
 
-Twenty-seven dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
+Twenty-eight dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
 
 Use warm, honest family-kitchen photography. Let the garlic and strawberry characters provide the whimsy outside the photographs.
 
@@ -160,6 +160,7 @@ Check a dish only after its new photograph is published and verified. This is a 
 - [ ] [Arroz con Pollo](../src/content/recipes/arroz-con-pollo-en.md)
 - [ ] [Asopao de Pollo](../src/content/recipes/asopao-de-pollo-en.md)
 - [ ] [Banana Oat Bread](../src/content/recipes/banana-oat-bread.md)
+- [ ] [Beef and Chicken Heart Burgers](../src/content/recipes/beef-and-chicken-heart-burgers.md)
 - [ ] [Brocoli Con Sabor](../src/content/recipes/brocoli-con-sabor-en.md)
 - [ ] [Brown Butter Gourmet Brownies](../src/content/recipes/brown-butter-gourmet-brownies.md)
 - [ ] [Cast Iron Flank Steak](../src/content/recipes/cast-iron-flank-steak.md)

@@ -36,7 +36,7 @@ A recipe written for Cookbook after that migration has no record in docs/migrati
 
 Each page keeps its image credit and license. Asset source records are in docs/migration.json.
 
-The [recipe photography plan](docs/recipe-photography.md) records the visual direction, capture checklist, and progress for all 29 dishes.
+The [recipe photography plan](docs/recipe-photography.md) records the visual direction, capture checklist, and progress for all 30 dishes.
 
 The [photo rulebook](docs/photo-rulebook.md) sets the quality bar for photographs and explains the reasons behind each rule, with practice drills. The [photo scorecard](docs/photo-scorecard.md) grades each candidate as keep, edit, or retake. The [photo and layout audit](docs/photo-audit-2026-10.md) records how the site crops photographs.
 
