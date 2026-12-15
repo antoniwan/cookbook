@@ -42,7 +42,6 @@ The burgers:
 ## Equipment
 
 - Food processor or meat grinder
-- Sheet pan, to chill the hearts and bacon
 - Large bowl
 - Cast iron skillet
 - Stiff metal spatula
@@ -51,10 +50,10 @@ The burgers:
 
 ## Method
 
-1. Trim the hearts and chill them with the bacon. Rinse the hearts, pat them dry, and pick out any dark clots or stringy vessel bits. Leave the fat on. Spread the hearts and bacon on a sheet pan and freeze about 20 minutes, until firm at the edges.
+1. Trim the hearts. Rinse them, pat them dry, and pick out any dark clots or stringy vessel bits. Leave the fat on.
 2. Pulse the hearts and bacon until finely minced. Going all the way to a paste is fine. Do not process the beef.
 3. Mix the hearts and bacon into the beef with the salt, pepper, garlic powder, onion powder, smoked paprika, and Worcestershire. Use your hands and stop after 30 to 60 seconds, as soon as it looks even. Fry a spoonful, taste it, and fix the salt now.
-4. Form patties about ¾ inch thick and press a shallow dimple into the center of each. Chill them 20 minutes. This mix is softer than straight beef and holds its shape better cold.
+4. Form patties about ¾ inch thick and press a shallow dimple into the center of each. This mix is softer than straight beef. If the patties slump, chill them 20 minutes before cooking (optional).
 5. Heat the oil in the cast iron over medium-high until it shimmers. Lay in the patties without crowding and leave them alone 4 to 5 minutes, until a deep brown crust forms.
 6. Flip once and cook 4 to 5 minutes more, until a thermometer in the center reads 165°F (74°C). Lay the cheddar on top for the last minute so it melts.
 7. Rest the patties 3 minutes. Build each burger: mayo on the bun, the patty with its cheese, and ketchup on top.
