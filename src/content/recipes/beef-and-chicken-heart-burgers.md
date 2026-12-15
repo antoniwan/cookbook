@@ -52,7 +52,7 @@ The burgers:
 ## Method
 
 1. Trim the hearts and chill them with the bacon. Rinse the hearts, pat them dry, and pick out any dark clots or stringy vessel bits. Leave the fat on. Spread the hearts and bacon on a sheet pan and freeze about 20 minutes, until firm at the edges.
-2. Pulse the hearts and bacon 10 to 15 times, until finely minced like ground meat, not a paste. Cold meat minces clean instead of smearing. Do not process the beef.
+2. Pulse the hearts and bacon until finely minced. Going all the way to a paste is fine. Do not process the beef.
 3. Mix the hearts and bacon into the beef with the salt, pepper, garlic powder, onion powder, smoked paprika, and Worcestershire. Use your hands and stop after 30 to 60 seconds, as soon as it looks even. Fry a spoonful, taste it, and fix the salt now.
 4. Form patties about ¾ inch thick and press a shallow dimple into the center of each. Chill them 20 minutes. This mix is softer than straight beef and holds its shape better cold.
 5. Heat the oil in the cast iron over medium-high until it shimmers. Lay in the patties without crowding and leave them alone 4 to 5 minutes, until a deep brown crust forms.
@@ -66,6 +66,7 @@ The burgers:
 - The first batch used a 1.06 lb pack of beef, 0.9 lb of hearts, and almost a pound of bacon.
 - Hearts are leaner than 80/20, and these patties have to cook through. The bacon puts the fat back.
 - No egg or breadcrumbs. The pulsed hearts bind the mix and give it a slightly springier bite.
+- Hearts ground to a paste don't hurt the burger, especially smashed. The mix just sticks a little more when you move it in the pan.
 - Served with corn on the cob, olive oil, and salt.
 - Nobody at the table could tell there were hearts in it until they were told.
 - Raw patties or balls freeze between parchment for up to 3 months.
