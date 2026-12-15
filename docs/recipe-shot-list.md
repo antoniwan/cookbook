@@ -1,12 +1,12 @@
 # Recipe shot list
 
-For Antonio. Updated December 7, 2026.
+For Antonio. Updated December 14, 2026.
 
 ## Scope
 
-The collection contains 29 dishes and 41 language-specific pages. Photograph each dish once for both languages.
+The collection contains 30 dishes and 42 language-specific pages. Photograph each dish once for both languages.
 
-Twenty-seven dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
+Twenty-eight dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
 
 Patatas y Batatas Bravas has a preparation photograph. It still needs a completed-dish cover.
 
@@ -14,7 +14,7 @@ The site is live with placeholders. This checklist does not block publication.
 
 ## Use this checklist
 
-1. Start with the 27 dishes that need covers.
+1. Start with the 28 dishes that need covers.
 2. Capture the cover before serving.
 3. Capture the recommended detail while the dish is available.
 4. Capture an optional process shot only when it explains the method.
@@ -124,6 +124,12 @@ Keep the existing bowl photograph in method step 3. Do not repeat that photograp
 - [ ] Optional process: photograph the shaved, dried carrots before coating them.
 
 ## Covers needed: mains
+
+### [Beef and Chicken Heart Burgers](../src/content/recipes/beef-and-chicken-heart-burgers.md)
+
+- [ ] Cover: photograph a whole burger at approximately 45 degrees, with the cheese melting over the patty.
+- [ ] Recommended detail: photograph the crunchy edge of a smashed patty in the cast iron.
+- [ ] Optional process: photograph the pulsed hearts beside the ground beef before mixing.
 
 ### [Cast Iron Flank Steak](../src/content/recipes/cast-iron-flank-steak.md)
 
