@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Structured data names the author in full, Antonio Rodríguez Martínez, the same as antoniwan.online and the other sites. The pages still say Antonio.
+
 - Add Beef and Chicken Heart Burgers: ground beef, chicken hearts, and bacon on brioche, with the smash version in the notes.
 
 - Add Pan-Fried Salmon Alfredo Spaghetti, the first recipe written for Cookbook instead of copied from Notes. The build check now requires every migrated recipe to be present and counts the feed from the recipe list, so a new recipe no longer needs a migration record.
