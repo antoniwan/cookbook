@@ -1,9 +1,12 @@
 import { SITE } from './recipe.ts';
 
+/** The same person, @id and name that antoniwan.online and his other sites use, so search engines and
+ * agents see one author. The page itself still says "Antonio". */
 export const AUTHOR = {
   '@type': 'Person',
   '@id': 'https://antoniwan.online/#person',
-  name: 'Antonio',
+  name: 'Antonio Rodríguez Martínez',
+  alternateName: ['Antonio', 'antoniwan'],
   url: 'https://antoniwan.online',
 };
 
