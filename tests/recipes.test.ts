@@ -67,6 +67,39 @@ test('recipe extraction keeps continuation lines with their original step', () =
   assert.equal(parts.introduction, 'A dish.');
 });
 
+test('group lead-in lines are neither ingredients nor part of one, in English and Spanish', () => {
+  const english = recipeParts(
+    '## Ingredients\n\nThe mix:\n\n- 1 pound ground beef\n- 1 tablespoon Worcestershire sauce\n\nThe burgers:\n\n- 4 brioche buns\n- Salt\n\n## Equipment\n\n- A bowl',
+  );
+  assert.deepEqual(english.ingredients, [
+    '1 pound ground beef',
+    '1 tablespoon Worcestershire sauce',
+    '4 brioche buns',
+    'Salt',
+  ]);
+  assert.deepEqual(english.equipment, ['A bowl']);
+  const spanish = recipeParts(
+    '## Ingredients\n\nEl pollo:\n\n- 2 libras de pollo\n- 1 cucharadita de sal\n\nEl caldero:\n\n- 2 tazas de arroz\n- ½ taza de sofrito\n',
+  );
+  assert.deepEqual(spanish.ingredients, [
+    '2 libras de pollo',
+    '1 cucharadita de sal',
+    '2 tazas de arroz',
+    '½ taza de sofrito',
+  ]);
+});
+
+test('ingredient continuation lines stay with their item beside a group lead-in line', () => {
+  const parts = recipeParts(
+    '## Ingredients\n\nThe sauce:\n\n- 2 cups berries,\n  fresh or frozen\n- 1 lemon\n\n  Zest it first.\n\nThe pancakes:\n\n- 2 eggs\n',
+  );
+  assert.deepEqual(parts.ingredients.map(plainText), [
+    '2 cups berries, fresh or frozen',
+    '1 lemon Zest it first.',
+    '2 eggs',
+  ]);
+});
+
 test('quantity controls scale fractions and leave ambiguous alternatives unchanged', () => {
   assert.equal(scaleIngredient('3 bananas, mashed', 2), '6 bananas, mashed');
   assert.equal(scaleIngredient('¾ cup honey', 2), '1½ cup honey');

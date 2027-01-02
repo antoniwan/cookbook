@@ -40,9 +40,16 @@ export function recipeParts(markdown: string): RecipeParts {
       .split(ordered ? /^\d+\.\s+/m : /^[-*]\s+/m)
       .map((item) => item.trim())
       .filter(Boolean);
+  // A group lead-in such as "The mix:" is its own unindented paragraph between lists, so it belongs to
+  // no ingredient. Indented lines and lines with no blank line above still continue theirs.
+  const ingredients = (sections.get('Ingredients') ?? '')
+    .split(/^[-*]\s+/m)
+    .slice(1)
+    .map((item) => item.split(/\n\s*\n(?=\S)/)[0].trim())
+    .filter(Boolean);
   return {
     introduction: (sections.get('Introduction') ?? '').trim(),
-    ingredients: list('Ingredients'),
+    ingredients,
     equipment: list('Equipment'),
     method: list('Method', true),
     notes: list('Notes'),
