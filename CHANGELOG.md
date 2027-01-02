@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Brown Butter Lemon Pancakes: boxed mix with brown butter, lemon, and vanilla, under a strained raspberry-blueberry sauce topped up with maple syrup.
+
 - Structured data names the author in full, Antonio Rodríguez Martínez, the same as antoniwan.online and the other sites. The pages still say Antonio.
 
 - Add Beef and Chicken Heart Burgers: ground beef, chicken hearts, and bacon on brioche, with the smash version in the notes.

@@ -1,12 +1,12 @@
 # Recipe shot list
 
-For Antonio. Updated December 14, 2026.
+For Antonio. Updated January 2, 2027.
 
 ## Scope
 
-The collection contains 30 dishes and 42 language-specific pages. Photograph each dish once for both languages.
+The collection contains 31 dishes and 43 language-specific pages. Photograph each dish once for both languages.
 
-Twenty-eight dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
+Twenty-nine dishes need a completed-dish cover. Fried Chicken Tender Nuggets and Mia's Vegan Cupcakes already have confirmed original covers.
 
 Patatas y Batatas Bravas has a preparation photograph. It still needs a completed-dish cover.
 
@@ -14,7 +14,7 @@ The site is live with placeholders. This checklist does not block publication.
 
 ## Use this checklist
 
-1. Start with the 28 dishes that need covers.
+1. Start with the 29 dishes that need covers.
 2. Capture the cover before serving.
 3. Capture the recommended detail while the dish is available.
 4. Capture an optional process shot only when it explains the method.
@@ -22,7 +22,7 @@ The site is live with placeholders. This checklist does not block publication.
 
 These boxes track capture, not publication. Track published replacements in the [photography plan](recipe-photography.md#completion-tracker).
 
-Minimum remaining capture: 27 cover photographs. Recommended capture: 27 covers and 27 details, plus selected process photographs.
+Minimum remaining capture: 29 cover photographs. Recommended capture: 29 covers and 29 details, plus selected process photographs.
 
 A complete refresh includes the two existing covers. That adds two covers and two details to the recommended capture.
 
@@ -204,6 +204,12 @@ Keep the existing bowl photograph in method step 3. Do not repeat that photograp
 - [ ] Cover: photograph the cooled, cut brownies at approximately 45 degrees.
 - [ ] Recommended detail: photograph a cut face and the thin crackled top together.
 - [ ] Optional process: photograph the amber butter solids after removing the saucepan from the heat.
+
+### [Brown Butter Lemon Pancakes](../src/content/recipes/brown-butter-lemon-pancakes.md)
+
+- [ ] Cover: photograph the stack at approximately 45 degrees, with the berry sauce running down the side.
+- [ ] Recommended detail: photograph a cut stack showing the centers and the sauce.
+- [ ] Optional process: photograph the amber flecks in the brown butter.
 
 ### [Egg-Free Pancakes for Mia Luna](../src/content/recipes/pancakes-sin-huevo-para-mia-luna-en.md)
 
