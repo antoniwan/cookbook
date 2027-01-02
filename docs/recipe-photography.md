@@ -4,11 +4,11 @@ For Antonio. Agreed direction: October 16, 2026.
 
 ## Goal
 
-Build a consistent photograph collection for all 30 dishes. Use the same photographs for each recipe's English and Spanish pages.
+Build a consistent photograph collection for all 31 dishes. Use the same photographs for each recipe's English and Spanish pages.
 
 Use the [recipe shot list](recipe-shot-list.md) for recipe-specific covers, details, and optional process photographs.
 
-Twenty-eight dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
+Twenty-nine dishes currently need completed-dish covers. The two existing original covers can remain; their replacements are optional.
 
 Use warm, honest family-kitchen photography. Let the garlic and strawberry characters provide the whimsy outside the photographs.
 
@@ -163,6 +163,7 @@ Check a dish only after its new photograph is published and verified. This is a 
 - [ ] [Beef and Chicken Heart Burgers](../src/content/recipes/beef-and-chicken-heart-burgers.md)
 - [ ] [Brocoli Con Sabor](../src/content/recipes/brocoli-con-sabor-en.md)
 - [ ] [Brown Butter Gourmet Brownies](../src/content/recipes/brown-butter-gourmet-brownies.md)
+- [ ] [Brown Butter Lemon Pancakes](../src/content/recipes/brown-butter-lemon-pancakes.md)
 - [ ] [Cast Iron Flank Steak](../src/content/recipes/cast-iron-flank-steak.md)
 - [ ] [Chilean Sea Bass](../src/content/recipes/chilean-sea-bass.md)
 - [ ] [Coquito de Moni](../src/content/recipes/coquito-de-moni-en.md)
