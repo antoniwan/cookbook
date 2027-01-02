@@ -4,6 +4,8 @@
 
 - Structured data names the author in full, Antonio Rodríguez Martínez, the same as antoniwan.online and the other sites. The pages still say Antonio.
 
+- Ingredient group labels such as "The mix:" and "El pollo:" no longer show up as ingredients, or stuck to the end of one, in the recipe JSON, the recipe structured data, and the home page search. The recipe pages look the same.
+
 - Add Beef and Chicken Heart Burgers: ground beef, chicken hearts, and bacon on brioche, with the smash version in the notes.
 
 - Add Pan-Fried Salmon Alfredo Spaghetti, the first recipe written for Cookbook instead of copied from Notes. The build check now requires every migrated recipe to be present and counts the feed from the recipe list, so a new recipe no longer needs a migration record.
